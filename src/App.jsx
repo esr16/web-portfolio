@@ -1,23 +1,9 @@
-import Navbar from './components/Navbar.jsx'
-import Hero from './components/Hero.jsx'
-import About from './components/About.jsx'
-import Skills from './components/Skills.jsx'
-import Projects from './components/Projects.jsx'
-import Contact from './components/Contact.jsx'
-import Footer from './components/Footer.jsx'
-
+import Carte from "./components/project_card.jsx";
 export default function App() {
-  return (
-    <>
-      <Navbar />
-      <main>
-        <Hero />
-        <About />
-        <Skills />
-        <Projects />
-        <Contact />
-      </main>
-      <Footer />
-    </>
-  )
+    return (
+        <>
+            <p className="font-medium text-2xl text-red-500"> test</p>
+            <Carte description={"je teste la description"} titre={"je teste le titre"}></Carte>
+        </>
+    )
 }
