@@ -7,9 +7,8 @@ export default function Navbar() {
                 </a>
 
                 <ul className="flex gap-15 text-sm">
-                    <li><a href="#about" className="text-accent transition hover:text-accent-soft">À propos</a></li>
-                    <li><a href="#projects" className="text-accent transition hover:text-accent-soft">Projets</a></li>
-                    <li><a href="#contact" className="text-accent transition hover:text-accent-soft">Contact</a></li>
+                    <li><a href="#/about" className="text-accent transition hover:text-accent-soft">À propos</a></li>
+                    <li><a href="#/contact" className="text-accent transition hover:text-accent-soft">Contact</a></li>
                 </ul>
             </nav>
         </header>

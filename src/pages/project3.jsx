@@ -4,10 +4,10 @@ export default function Project3() {
     return (
         <div className="mx-auto flex max-w-4xl flex-col gap-8 px-4 pb-16">
             <div className="flex flex-col items-center gap-4 py-12 text-center">
-                <h1 className="text-5xl text-accent-soft">Sécurisation d'un système d'information</h1>
+                <h1 className="text-5xl text-accent-soft">Gestion d'un système d'information</h1>
                 <div className="h-1 w-16 rounded-full bg-accent" />
                 <p className="mt-4 max-w-2xl text-accent">
-                    Projet d'administration et de sécurisation du système d'information d'une entreprise
+                    Projet d'administration du système d'information d'une entreprise
                     qui déménage et ouvre un second site
                 </p>
                 <Technologies tech1={"VMware"} tech2={"Windows Server"} tech3={"Active Directory"} tech4={"GPO"} tech5={"Zabbix"}/>

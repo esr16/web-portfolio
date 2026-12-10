@@ -3,7 +3,16 @@ import NavBar from "./components/navbar.jsx";
 import Project1 from "./pages/project1.jsx";
 import Project2 from "./pages/project2.jsx";
 import Project3 from "./pages/project3.jsx";
+import Project4 from "./pages/project4.jsx";
+import Project5 from "./pages/project5.jsx";
+import About from "./pages/about.jsx";
+import Contact from "./pages/contact.jsx";
 import {useEffect, useState} from "react";
+import imageNetwork from "./assets/image-network.jpg";
+import imageSupervision from "./assets/image_supervision.jpg";
+import imageSystem from "./assets/image-system.jpg";
+import imageRecherche from "./assets/image_rechercheop.jpg";
+import imageDAD from "./assets/image_Dad.jpg";
 
 export default function App() {
     const [hash, setHash] = useState(window.location.hash);
@@ -17,12 +26,28 @@ export default function App() {
     if (hash === '#/project1') page = <Project1/>;
     else if (hash === '#/project2') page = <Project2/>;
     else if (hash === '#/project3') page = <Project3/>;
+    else if (hash === '#/about') page = <About/>;
+    else if (hash === '#/contact') page = <Contact/>;
+    else if (hash === '#/project4') page = <Project4/>;
+    else if (hash === '#/project5') page = <Project5/>;
     else page = (
-            <div className="flex min-h-screen flex-wrap py-6 px-24 justify-center gap-12 items-center">
-                <Carte description={"Projet Funkytown"} titre={"Réseaux"} lien={"#/project1"}></Carte>
-                <Carte description={"Projet systèmes"} titre={"Supervision Zabbix"} lien={"#/project2"}></Carte>
-                <Carte description={"Projet MedGroup"} titre={"Réseaux et systèmes"} lien={"#/project3"}></Carte>
-            </div>
+            <>
+                <div className="flex flex-col items-center gap-4 pt-12 text-center">
+                    <h1 className="text-5xl text-accent-soft">Mon Portfolio</h1>
+                    <div className="h-1 w-16 rounded-full bg-accent" />
+                    <p className="max-w-2xl text-accent">
+                        Mes projets
+                    </p>
+                </div>
+
+                <div className="flex flex-wrap py-12 px-24 justify-center gap-12 items-center">
+                    <Carte description={"Projet Funkytown"} titre={"Réseaux"} lien={"#/project1"} image={imageNetwork}></Carte>
+                    <Carte description={"Projet Zabbix"} titre={"Supervision Zabbix"} lien={"#/project2"} image={imageSupervision}></Carte>
+                    <Carte description={"Projet XANADU"} titre={"Réseaux et systèmes"} lien={"#/project3"} image={imageSystem}></Carte>
+                    <Carte description={"Projet application web distribuée"} titre={"DAD"} lien={"#/project4"} image={imageDAD}></Carte>
+                    <Carte description={"Projet recherche opérationnelle"} titre={"Recherche opérationnelle"} lien={"#/project5"} image={imageRecherche}></Carte>
+                </div>
+            </>
         );
 
     return (
