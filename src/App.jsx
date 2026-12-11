@@ -9,10 +9,10 @@ import About from "./pages/about.jsx";
 import Contact from "./pages/contact.jsx";
 import {useEffect, useState} from "react";
 import imageNetwork from "./assets/image-network.jpg";
-import imageSupervision from "./assets/image_supervision.jpg";
+import imageSupervision from "./assets/image-supervision.jpg";
 import imageSystem from "./assets/image-system.jpg";
-import imageRecherche from "./assets/image_rechercheop.jpg";
-import imageDAD from "./assets/image_Dad.jpg";
+import imageRecherche from "./assets/image-rechercheop.jpg";
+import imageDAD from "./assets/image-Dad.jpg";
 
 export default function App() {
     const [hash, setHash] = useState(window.location.hash);
