@@ -17,9 +17,8 @@ export default function Project4() {
                 <section className="space-y-4">
                     <h2 className="text-2xl text-accent-soft">Description du projet</h2>
                     <p className="leading-relaxed text-accent">
-                        Dans le cadre du module de développement d'applications distribuées en 3ᵉ année au CESI,
-                        nous devions concevoir une application web dont le frontend, le backend et la base de
-                        données sont dissociés, tout en adoptant une démarche DevOps : travail collaboratif sur
+                        Dans le cadre du module développement d'application distribuée de 3ᵉ année, nous devions concevoir une application web dont le frontend, le backend et la base de
+                        données sont séparés (microservices), tout en adoptant une démarche DevOps : travail collaboratif sur
                         Git, conteneurisation et déploiement reproductible.
                     </p>
                 </section>
@@ -38,11 +37,11 @@ export default function Project4() {
                             utilisation des hooks et mise en forme avec Tailwind.
                         </li>
                         <li className="rounded-lg border border-taupe-500/20 bg-taupe-500/10 p-4">
-                            <strong>Authentification JWT :</strong> connexion sécurisée par jetons, avec contrôle
+                            <strong>Authentification JWT :</strong> connexion sécurisée par Token JWT, avec contrôle
                             d'accès côté API et côté interface.
                         </li>
                         <li className="rounded-lg border border-taupe-500/20 bg-taupe-500/10 p-4">
-                            <strong>Docker et Docker Compose :</strong> conteneurisation du frontend, du backend
+                            <strong>Docker :</strong> conteneurisation du frontend, du backend
                             et de la base de données pour lancer l'application à l'identique sur n'importe quel serveur.
                         </li>
                         <li className="rounded-lg border border-taupe-500/20 bg-taupe-500/10 p-4">
@@ -57,7 +56,7 @@ export default function Project4() {
                 <section className="space-y-4">
                     <h2 className="text-2xl text-accent-soft">Résultat</h2>
                     <p className="leading-relaxed text-accent">
-                        À compléter : ce qui fonctionnait à la fin, la difficulté rencontrée et ce que tu en as appris.
+                        Malgrès une application qui n'était pas en microservices, nous avions un site fonctionnelle qui répondait aux besoins d'un projet.
                     </p>
                 </section>
             </div>

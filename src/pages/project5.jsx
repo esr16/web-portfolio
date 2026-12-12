@@ -17,8 +17,7 @@ export default function Project5() {
                 <section className="space-y-4">
                     <h2 className="text-2xl text-accent-soft">Description du projet</h2>
                     <p className="leading-relaxed text-accent">
-                        Dans le cadre du module de recherche opérationnelle en 3ᵉ année au CESI, nous répondions
-                        à un appel à manifestation d'intérêt de l'ADEME sur la mobilité intelligente. Le problème :
+                        Dans le cadre du module de recherche opérationnelle en 3ᵉ année, nous devions aider l"entreprise ADEME dans sa logistique de livraison. Le problème :
                         calculer sur un réseau routier une tournée qui relie un ensemble de villes puis revient
                         à son point de départ, en minimisant la durée totale du trajet.
                     </p>
@@ -35,23 +34,19 @@ export default function Project5() {
                         </li>
                         <li className="rounded-lg border border-taupe-500/20 bg-taupe-500/10 p-4">
                             <strong>Analyse de complexité :</strong> étude théorique de la difficulté du problème
-                            pour justifier le recours à des méthodes de résolution adaptées.
+                            pour justifier l'utilisation de différents algorithme adapté en fonction de la taille des villes.
                         </li>
                         <li className="rounded-lg border border-taupe-500/20 bg-taupe-500/10 p-4">
                             <strong>Contraintes supplémentaires :</strong> prise en compte de contraintes
                             réalistes (par exemple plusieurs véhicules, fenêtres de temps ou routes restreintes).
                         </li>
                         <li className="rounded-lg border border-taupe-500/20 bg-taupe-500/10 p-4">
-                            <strong>Résolution en Python :</strong> génération d'instances aléatoires et
+                            <strong>Résolution en Python :</strong> génération d'instances de graphe aléatoires et
                             implémentation d'au moins deux méthodes de résolution différentes.
                         </li>
                         <li className="rounded-lg border border-taupe-500/20 bg-taupe-500/10 p-4">
                             <strong>Étude expérimentale :</strong> plan d'expérience et analyse statistique pour
                             comparer les performances et les limites des algorithmes.
-                        </li>
-                        <li className="rounded-lg border border-taupe-500/20 bg-taupe-500/10 p-4">
-                            <strong>Livrables :</strong> notebooks Jupyter présentant la démarche et le code,
-                            puis soutenance orale des résultats.
                         </li>
                     </ul>
                 </section>
@@ -61,7 +56,9 @@ export default function Project5() {
                 <section className="space-y-4">
                     <h2 className="text-2xl text-accent-soft">Résultat</h2>
                     <p className="leading-relaxed text-accent">
-                        À compléter : les algorithmes retenus, ce que l'étude expérimentale a montré, et une difficulté rencontrée.
+                       Nous avions trois algorithmes différents en fonction de nos tailles de graphe : des algorithmes exactes,
+                        heuristique et méta-heuristique. Nous pouvions couvrir des graphes de plus de 200 noeuds grâce à notre
+                        méthode k-means qui permettait de diviser les graphes en sosu-graphes. L'ensemble des besoins ont été couverts.
                     </p>
                 </section>
             </div>

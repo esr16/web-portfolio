@@ -53,8 +53,8 @@ export default function Project2() {
                 <section className="space-y-4">
                     <h2 className="text-2xl text-accent-soft">Résultat</h2>
                     <p className="leading-relaxed text-accent">
-                        La supervision couvrait les switchs et les routeurs du client, avec des alertes et une carte
-                        lisible par des non-techniciens. Le projet a été jugé suffisamment abouti pour que sa vente
+                        La supervision surveillait les switchs et les routeurs du client, avec des alertes et une carte
+                        lisible par des non informaticiens. Le projet a été jugé suffisamment abouti pour que sa vente
                         au client soit envisagée.
                     </p>
                 </section>

@@ -17,7 +17,7 @@ export default function Project1() {
                     <h2 className="text-2xl text-accent-soft">Description du projet</h2>
                     <p className="leading-relaxed text-accent">
                         Dans le cadre de ce projet, réalisé sur Cisco Packet Tracer en équipe de 3, nous devions
-                        répondre aux besoins numériques de plusieurs organisations de la ville fictive de Funkytown :
+                        répondre aux besoins de plusieurs organisations de la ville fictive de Funkytown :
                         l'entreprise eXia, la bibliothèque municipale, le groupe Engie et l'entreprise Digiplex.
                     </p>
                 </section>
@@ -34,14 +34,14 @@ export default function Project1() {
                             <strong>Routage inter-VLAN :</strong> communication entre les VLAN via le routeur (router-on-a-stick) et via un switch layer 3.
                         </li>
                         <li className="rounded-lg border  border-taupe-500/20 bg-taupe-500/10 p-4">
-                            <strong>EtherChannel :</strong> agrégation des liaisons entre les switchs des différents étages du bâtiment Digiplex pour gagner en débit et en redondance.
+                            <strong>EtherChannel :</strong> regroupement des liaisons entre les switchs des différents étages du bâtiment Digiplex pour gagner en débit et en redondance.
                         </li>
                         <li className="rounded-lg border  border-taupe-500/20 bg-taupe-500/10 p-4">
                             <strong>Services réseau :</strong> DHCP et DNS pour automatiser l'adressage et résoudre les noms.
                         </li>
                         <li className="rounded-lg border  border-taupe-500/20 bg-taupe-500/10 p-4">
                             <strong>Sécurisation et administration :</strong> accès physiques protégés et
-                            administration à distance des équipements en SSH.
+                            administration à distance des équipements via SSH.
                         </li>
                         <li className="rounded-lg border  border-taupe-500/20 bg-taupe-500/10 p-4">
                             <strong>IPv6 et tunnel :</strong> interconnexion du bureau eXia avec le cloud grâce à un
