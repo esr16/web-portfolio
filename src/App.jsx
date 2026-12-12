@@ -13,8 +13,11 @@ import imageSupervision from "./assets/image-supervision.jpg";
 import imageSystem from "./assets/image-system.jpg";
 import imageRecherche from "./assets/image-rechercheop.jpg";
 import imageDAD from "./assets/image-Dad.jpg";
+import { useLang } from "./anglaisContexte.jsx";
+
 
 export default function App() {
+    const {t} = useLang();
     const [hash, setHash] = useState(window.location.hash);
     useEffect(() => {
         const onChange = () => setHash(window.location.hash);
@@ -33,19 +36,19 @@ export default function App() {
     else page = (
             <>
                 <div className="flex flex-col items-center gap-4 pt-12 text-center">
-                    <h1 className="text-5xl text-accent-soft">Mon Portfolio</h1>
+                    <h1 className="text-5xl text-accent-soft">{t("home.title")}</h1>
                     <div className="h-1 w-16 rounded-full bg-accent" />
                     <p className="max-w-2xl text-accent">
-                        Mes projets
+                        {t("home.subtitle")}
                     </p>
                 </div>
 
                 <div className="flex flex-wrap py-12 px-24 justify-center gap-12 items-center">
-                    <Carte description={"Projet Funkytown"} titre={"Réseaux"} lien={"#/project1"} image={imageNetwork}></Carte>
-                    <Carte description={"Projet Zabbix"} titre={"Supervision Zabbix"} lien={"#/project2"} image={imageSupervision}></Carte>
-                    <Carte description={"Projet XANADU"} titre={"Réseaux et systèmes"} lien={"#/project3"} image={imageSystem}></Carte>
-                    <Carte description={"Projet application web distribuée"} titre={"DAD"} lien={"#/project4"} image={imageDAD}></Carte>
-                    <Carte description={"Projet recherche opérationnelle"} titre={"Recherche opérationnelle"} lien={"#/project5"} image={imageRecherche}></Carte>
+                    <Carte description={t("card1.desc")} titre={t("card1.title")} lien={"#/project1"} image={imageNetwork}></Carte>
+                    <Carte description={t("card2.desc")} titre={t("card2.title")} lien={"#/project2"} image={imageSupervision}></Carte>
+                    <Carte description={t("card3.desc")} titre={t("card3.title")} lien={"#/project3"} image={imageSystem}></Carte>
+                    <Carte description={t("card4.desc")} titre={t("card4.title")} lien={"#/project4"} image={imageDAD}></Carte>
+                    <Carte description={t("card5.desc")} titre={t("card5.title")} lien={"#/project5"} image={imageRecherche}></Carte>
                 </div>
             </>
         );

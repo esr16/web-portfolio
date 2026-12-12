@@ -1,11 +1,14 @@
+import { useLang } from "../anglaisContexte.jsx";
+
 export default function Contact() {
+    const { t } = useLang();
     return (
         <div className="mx-auto flex max-w-4xl flex-col items-center gap-4 px-4 pb-16 text-center">
             <div className="flex flex-col items-center gap-4 py-12">
-                <h1 className="text-5xl text-accent-soft">Me contacter</h1>
+                <h1 className="text-5xl text-accent-soft">{t("contact.title")}</h1>
                 <div className="h-1 w-16 rounded-full bg-accent" />
                 <p className="mt-4 max-w-2xl text-accent">
-                    Une question, une opportunité ou une simple envie d'échanger ? N'hésitez pas à me contacter !
+                    {t("contact.description")}
                 </p>
             </div>
 
@@ -24,7 +27,7 @@ export default function Contact() {
                         href="tel:+33677896493"
                         className="flex flex-col gap-1 rounded-lg border border-taupe-500/20 bg-taupe-500/10 p-6 text-accent transition hover:bg-taupe-500/20"
                     >
-                        <span className="text-sm text-accent-soft">Téléphone</span>
+                        <span className="text-sm text-accent-soft">{t("contact.phone")}</span>
                         <span className="text-lg">06 77 89 64 93</span>
                     </a>
                 </li>

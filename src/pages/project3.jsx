@@ -1,53 +1,47 @@
 import Technologies from "../components/technologies.jsx";
+import { useLang } from "../anglaisContexte.jsx";
 
 export default function Project3() {
+    const { t } = useLang();
+
     return (
         <div className="mx-auto flex max-w-4xl flex-col gap-8 px-4 pb-16">
             <div className="flex flex-col items-center gap-4 py-12 text-center">
-                <h1 className="text-5xl text-accent-soft">Gestion d'un système d'information</h1>
+                <h1 className="text-5xl text-accent-soft">{t("p3.title")}</h1>
                 <div className="h-1 w-16 rounded-full bg-accent" />
                 <p className="mt-4 max-w-2xl text-accent">
-                    Projet d'administration du système d'information d'une entreprise
-                    qui déménage et ouvre un second site
+                    {t("p3.subtitle")}
                 </p>
                 <Technologies tech1={"VMware"} tech2={"Windows Server"} tech3={"Active Directory"} tech4={"GPO"} tech5={"Zabbix"}/>
             </div>
 
             <div className="flex flex-col gap-4 rounded-lg border border-taupe-500/20 bg-taupe-500/10 p-6 sm:p-8">
                 <section className="space-y-4">
-                    <h2 className="text-2xl text-accent-soft">Description du projet</h2>
+                    <h2 className="text-2xl text-accent-soft">{t("section.description")}</h2>
                     <p className="leading-relaxed text-accent">
-                        L'entreprise XANADU déménageait dans un nouveau batiment et ouvrait un bureau distant
-                        à Springfield. Son directeur voulait un  système d'information stable, sécurisé et facile à administrer, pour éviter
-                        de subir une attaque par rançongiciel. En équipe de 4, dont j'étais la cheffe de projet, nous devions
-                        concevoir la nouvelle architecture et la démontrer avec une maquette fonctionnelle.
+                        {t("p3.description")}
                     </p>
                 </section>
             </div>
 
             <div className="flex flex-col gap-4 rounded-lg border border-taupe-500/20 bg-taupe-500/10 p-6 sm:p-8">
                 <section className="space-y-4">
-                    <h2 className="text-2xl text-accent-soft">Technologies et solutions mises en œuvre</h2>
+                    <h2 className="text-2xl text-accent-soft">{t("section.tech")}</h2>
                     <ul className="flex flex-col gap-2 text-accent">
                         <li className="rounded-lg border border-taupe-500/20 bg-taupe-500/10 p-4">
-                            <strong>Virtualisation VMware :</strong> maquette complète du système d'information
-                            sous forme de machines virtuelles (serveurs, postes clients Windows, surveillance Zabbix).
+                            <strong>{t("p3.vmware.title")}</strong> {t("p3.vmware.text")}
                         </li>
                         <li className="rounded-lg border border-taupe-500/20 bg-taupe-500/10 p-4">
-                            <strong>Active Directory :</strong> conception du schéma de l'annuaire et mise en place
-                            des services de domaine, de la résolution de noms et de l'adressage.
+                            <strong>{t("p3.ad.title")}</strong> {t("p3.ad.text")}
                         </li>
                         <li className="rounded-lg border border-taupe-500/20 bg-taupe-500/10 p-4">
-                            <strong>Stratégies de groupe (GPO) :</strong> mise en place de GPO pour sécuriser et
-                            administrer les postes et les serveurs du domaine.
+                            <strong>{t("p3.gpo.title")}</strong> {t("p3.gpo.text")}
                         </li>
                         <li className="rounded-lg border border-taupe-500/20 bg-taupe-500/10 p-4">
-                            <strong>Partages de fichiers :</strong> dossiers partagés par service avec des droits
-                            d'accès adaptés aux besoins de chaque équipe.
+                            <strong>{t("p3.shares.title")}</strong> {t("p3.shares.text")}
                         </li>
                         <li className="rounded-lg border border-taupe-500/20 bg-taupe-500/10 p-4">
-                            <strong>Supervision Zabbix :</strong> surveillance des serveurs et des hôtes pour détecter
-                            rapidement les anomalies.
+                            <strong>{t("p3.zabbix.title")}</strong> {t("p3.zabbix.text")}
                         </li>
                     </ul>
                 </section>
@@ -55,10 +49,9 @@ export default function Project3() {
 
             <div className="flex flex-col gap-4 rounded-lg border border-taupe-500/20 bg-taupe-500/10 p-6 sm:p-8">
                 <section className="space-y-4">
-                    <h2 className="text-2xl text-accent-soft">Résultat</h2>
+                    <h2 className="text-2xl text-accent-soft">{t("section.result")}</h2>
                     <p className="leading-relaxed text-accent">
-                        La maquette était entièrement fonctionnelle lors de la démonstration : l'ensemble des
-                        éléments mis en place fonctionnait comme prévu.
+                        {t("p3.result")}
                     </p>
                 </section>
             </div>
