@@ -26,8 +26,8 @@ export default function About() {
                 </p>
             </div>
             <a
-                href="/CV-elodie-simoncesi"
-                download="CV-elodie-simoncesi.pdf"
+                href="/cv-elodie-simon.pdf"
+                download="cv-elodie-simon.pdf"
                 className="rounded-lg border border-taupe-500/20 bg-taupe-500/10 px-6 py-3 text-accent transition hover:bg-taupe-500/20 hover:text-accent-soft"
             >
                 Télécharger mon CV
